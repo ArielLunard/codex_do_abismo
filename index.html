@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Códex do Abismo - RPG de Horror Cósmico</title>
+  <meta name="description" content="Um sistema de RPG de horror cósmico onde cada evolução cobra seu preço. O abismo olha de volta.">
+  <link rel="icon" type="image/x-icon" href="img/eye.ico">
+  <link rel="icon" type="image/png" href="img/eye.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="main-body">
+  <!-- Navigation -->
+  <nav class="navigation" id="nav">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+        <span>Códex</span>
+      </a>
+      
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#despertar">O Despertar</a></li>
+        <li><a href="#calculadora">Calculadora</a></li>
+        <li><a href="#escala">A Escala</a></li>
+        <li><a href="#atributos">Atributos</a></li>
+        <li><a href="#familias">Famílias</a></li>
+        <li><a href="#mercador">O Mercador</a></li>
+        <li><a href="#combate">Combate</a></li>
+        <li><a href="#grimorio">O Grimório</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="eye-portal animate-float">
+        <div class="eye-outer">
+          <div class="eye-lid"></div>
+          <div class="eye-ring eye-ring-1"></div>
+          <div class="eye-ring eye-ring-2"></div>
+          <div class="eye-ring eye-ring-3"></div>
+          <div class="eye-inner">
+            <div class="eye-iris">
+              <div class="eye-pupil"><div class="eye-void"></div></div>
+            </div>
+          </div>
+          <div class="eye-glow"></div>
+        </div>
+      </div>
+      <h1 class="hero-title text-gold-gradient">Códex do Abismo</h1>
+      <p class="hero-subtitle">"O Preço do Poder é a Humanidade"</p>
+      <div class="hero-divider">
+        <div class="divider-line"></div>
+        <svg class="divider-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="15" cy="12" r="1"/>
+          <path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/>
+        </svg>
+        <div class="divider-line"></div>
+      </div>
+      <p class="hero-description">
+        Um sistema de RPG de horror cósmico onde cada evolução cobra seu preço. 
+        Adentre o abismo e descubra até onde você está disposto a ir pelo poder.
+      </p>
+      <a href="#escala" class="hero-cta animate-pulse-glow">Iniciar Leitura</a>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </div>
+  </header>
+
+  <!-- Section: O Despertar -->
+  <section class="section" id="despertar">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title text-gold-gradient">O Despertar: Escala 9</h2>
+        <p class="section-subtitle">Guia do Iniciante</p>
+        <div class="section-divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+      </div>
+      <div class="section-content">
+        <div class="despertar-grid">
+          <div class="despertar-card">
+            <div class="despertar-card-header"><h3>Criação do Personagem</h3></div>
+            <p class="despertar-intro">Todo iniciado na Escala 9 começa com um <strong>Pool de 20 Pontos</strong>.</p>
+            <div class="despertar-rules">
+              <h4>Regras:</h4>
+              <ul><li><span class="rule-label">Mínimo:</span> 0</li><li><span class="rule-label">Máximo:</span> 4</li></ul>
+            </div>
+          </div>
+          <div class="despertar-card">
+            <div class="despertar-card-header"><h3>Status de Iniciante</h3></div>
+            <ul class="status-list">
+              <li><span class="status-label">Ações:</span><span class="status-value">3 Ações</span></li>
+              <li><span class="status-label">Status Social:</span><span class="status-value">Humano</span></li>
+            </ul>
+          </div>
+          <div class="despertar-card">
+            <div class="despertar-card-header"><h3>Fragilidade Inicial</h3></div>
+            <div class="survival-formulas">
+              <div class="survival-formula"><span class="formula-name">PV:</span><code>50 + (10x Vigor)</code></div>
+              <div class="survival-formula"><span class="formula-name">DEF:</span><code>10 + Resiliciência</code></div>
+              <div class="survival-formula"><span class="s-formula-name">PS:</span><code>30 + (10x Sanidade)</code></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Calculadora -->
+  <section class="section section-alt" id="calculadora">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title text-gold-gradient">Calculadora de Atributos</h2>
+        <div class="section-divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+      </div>
+      <div class="section-content">
+        <div class="calculator-container">
+          <div class="calculator-header">
+            <div class="points-display">
+              <span class="points-label">Pontos Restantes:</span>
+              <span class="points-value" id="pointsRemaining">20</span>
+            </div>
+            <button class="reset-btn" id="resetBtn">Resetar</button>
+          </div>
+          <div class="attributes-calculator">
+            <div class="attr-category">
+              <div class="category-header category-defensive"><h4>Defensivos</h4></div>
+              <div class="attr-row" data-attr="vigor"><span class="attr-name">Vigor</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+              <div class="attr-row" data-attr="sanidade"><span class="attr-name">Sanidade</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+              <div class="attr-row" data-attr="resiliencia"><span class="attr-name">Resiliência</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+            </div>
+            <div class="attr-category">
+              <div class="category-header category-useful"><h4>Úteis</h4></div>
+              <div class="attr-row" data-attr="mente"><span class="attr-name">Mente</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+              <div class="attr-row" data-attr="presenca"><span class="attr-name">Presença</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+              <div class="attr-row" data-attr="sabedoria"><span class="attr-name">Sabedoria</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+            </div>
+            <div class="attr-category">
+              <div class="category-header category-combat"><h4>Combate</h4></div>
+              <div class="attr-row" data-attr="forca"><span class="attr-name">Força</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+              <div class="attr-row" data-attr="pontaria"><span class="attr-name">Pontaria</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+              <div class="attr-row" data-attr="arcaismo"><span class="attr-name">Arcaísmo</span><div class="attr-controls"><button class="attr-btn attr-minus">-</button><span class="attr-value">0</span><button class="attr-btn attr-plus">+</button></div></div>
+            </div>
+          </div>
+          <div class="calculated-stats">
+            <div class="stats-grid">
+              <div class="stat-box stat-pv"><span class="stat-label">PV</span><span class="stat-value" id="calcPV">50</span></div>
+              <div class="stat-box stat-def"><span class="stat-label">DEF</span><span class="stat-value" id="calcDEF">10</span></div>
+              <div class="stat-box stat-ps"><span class="stat-label">PS</span><span class="stat-value" id="calcPS">30</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: O Grimório -->
+  <section class="section" id="grimorio">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="grimorio-title">O Grimório dos Caminhos</h2>
+        <p class="section-subtitle"> la lousa dos Caminhos do Poder</p>
+      </div>
+      <div class="section-content">
+        <div class="path-seals" id="pathSeals"></div>
+
+        <!-- ÁREA DE LEITURA: O livro aparecerá aqui, dentro da página -->
+        <div id="reading-area" class="reading-area">
+            <div class="scene">
+                <div class="book" id="book"></div>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERLAY DO LIVRO 3D -->
+  <div id="overlay">
+    <button class="btn-close" onclick="closeBook()">✕ FECHAR LIVRO</button>
+    <div class="scene">
+      <div class="book" id="book"></div>
+    </div>
+  </div>
+
+  <!-- Section: Famílias (ESTA É A PARTE QUE ESTAVA FALTANDO) -->
+  <section class="section" id="familias">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title text-gold-gradient">Famílias do Abismo</h2>
+        <p class="section-subtitle">Heranças, marcas e essências</p>
+        <div class="section-divider">
+          <div class="divider-line"></div>
+          <div class="divider-diamond"></div>
+          <div class="divider-line"></div>
+        </div>
+      </div>
+
+      <div class="section-content">
+        <p class="intro-text text-center">
+          Linhagens tocadas pelo abismo carregam traços genéticos e afinidades de essência que moldam seus descendentes.
+        </p>
+
+        <div class="family-grid" id="familiesGrid">
+          <!-- As famílias serão injetadas aqui pelo script.js -->
+          <div class="family-placeholder">Invocando linhagens do abismo...</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <h3 class="footer-title text-gold-gradient">Códex do Abismo</h3>
+      <p class="footer-copy">&copy; 2024 Todos os direitos reservados ao vazio eterno.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
